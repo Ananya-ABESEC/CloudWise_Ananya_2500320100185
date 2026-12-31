@@ -2,7 +2,7 @@
 
 **Student:** Ananya  
 **University roll number:** 2500320100185  
-**Section:** CSE 1  
+**Section:** CSE 11  
 **Course:** Fundamental Cloud Computing (25VA302)  
 **Problem chosen:** 2 — CloudWise
 
